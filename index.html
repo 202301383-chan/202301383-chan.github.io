@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>황찬현 | Portfolio</title>
-  <meta name="description" content="한국외국어대학교 컴퓨터공학부 황찬현의 포트폴리오. AI와 백엔드에 관심이 많습니다.">
+  <meta name="description" content="한국외국어대학교 컴퓨터공학부 황찬현의 포트폴리오. AI와 백엔드에 관심이 많고, HUFS-SARAM 팀 프로젝트에서 백엔드를 맡았습니다.">
   <style>
     :root {
       --bg: #f6f7f9; --fg: #1b1f24; --muted: #5b6470; --card: #ffffff;
@@ -57,6 +57,23 @@
     dl.info { display: grid; grid-template-columns: max-content 1fr; gap: 8px 20px; margin: 0; }
     dl.info dt { color: var(--muted); }
     dl.info dd { margin: 0; }
+    .project { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 22px 24px; }
+    .project .top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 12px; }
+    .project h3 { margin: 0; font-size: 1.2rem; }
+    .project .meta { color: var(--muted); font-size: .9rem; }
+    .project p { margin: 10px 0; }
+    .project .role { display: inline-block; background: var(--accent); color: #fff; border-radius: 6px; padding: 2px 10px; font-size: .85rem; font-weight: 600; }
+    .project ul { margin: 8px 0 12px; padding-left: 20px; color: var(--muted); }
+    .tech { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+    .tech span { border: 1px solid var(--line); border-radius: 6px; padding: 2px 8px; font-size: .85rem; color: var(--muted); }
+    .links { display: flex; flex-wrap: wrap; gap: 16px; font-weight: 600; }
+    .timeline { list-style: none; margin: 0; padding: 0; }
+    .timeline li { position: relative; padding: 0 0 18px 22px; border-left: 2px solid var(--line); margin-left: 6px; }
+    .timeline li:last-child { padding-bottom: 0; }
+    .timeline li::before { content: ""; position: absolute; left: -7px; top: 6px; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); }
+    .timeline h3 { margin: 0; font-size: 1.05rem; }
+    .timeline p { margin: 2px 0 0; color: var(--muted); }
+    .why p { margin: 0 0 12px; }
     footer { padding: 32px 0 48px; color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); }
     @media (max-width: 520px) { nav ul { gap: 12px; font-size: .9rem; } header.hero { padding-top: 48px; } }
   </style>
@@ -67,9 +84,10 @@
       <a class="logo" href="#">황찬현</a>
       <ul>
         <li><a href="#about">소개</a></li>
-        <li><a href="#now">활동</a></li>
+        <li><a href="#projects">프로젝트</a></li>
+        <li><a href="#experience">경험</a></li>
         <li><a href="#skills">기술</a></li>
-        <li><a href="#contact">연락처</a></li>
+        <li><a href="#goals">목표</a></li>
       </ul>
     </div>
   </nav>
@@ -80,7 +98,7 @@
     <p>한국외국어대학교 컴퓨터공학부 학생입니다.</p>
     <div class="btns">
       <a class="btn" href="https://github.com/202301383-chan">GitHub 보기</a>
-      <a class="btn ghost" href="#contact">연락하기</a>
+      <a class="btn ghost" href="#projects">프로젝트 보기</a>
     </div>
   </header>
 
@@ -92,24 +110,63 @@
         <dt>소속</dt><dd>한국외국어대학교 컴퓨터공학부</dd>
         <dt>관심 분야</dt><dd>AI, 백엔드</dd>
       </dl>
-    </section>
-
-    <section id="now">
-      <h2>현재 하고 있는 것</h2>
-      <div class="grid">
+      <div class="grid" style="margin-top:20px">
         <div class="card">
-          <h3>🌐 포트폴리오 페이지</h3>
-          <p>GitHub Pages로 개인 포트폴리오 페이지를 만들고 있습니다. 지금 보고 계신 이 페이지입니다.</p>
+          <h3>🤖 AI에 관심을 갖게 된 계기</h3>
+          <p>요즘 가장 주목받는 분야라 관심을 갖게 되었고, <strong>머신러닝</strong> 수업을 들었습니다. 어려웠지만 오히려 더 깊이 알고 싶다는 흥미가 생긴 수업이었습니다.</p>
         </div>
         <div class="card">
-          <h3>🏆 대회 참여</h3>
-          <p>교내 및 교외 대회에 참여하며 실력을 키우고 있습니다.</p>
-        </div>
-        <div class="card">
-          <h3>📚 기초 공부</h3>
-          <p>Python과 C 기초를 공부하고 있습니다.</p>
+          <h3>🖥️ 백엔드에 관심을 갖게 된 계기</h3>
+          <p>오픈소스SW 수업의 팀 프로젝트에서 백엔드를 맡았습니다. 서버와 API, 데이터가 맞물려 서비스가 돌아가는 과정을 직접 만들어 보면서 흥미가 생겼습니다.</p>
         </div>
       </div>
+    </section>
+
+    <section id="projects">
+      <h2>프로젝트</h2>
+      <article class="project">
+        <div class="top">
+          <h3>HUFS-SARAM</h3>
+          <span class="meta">오픈소스SW 수업 · 팀 프로젝트</span>
+        </div>
+        <p>한국외국어대학교 학생을 위한 <strong>익명 기반 실시간 채팅 및 커뮤니티 서비스</strong>입니다. 익명 게시판과 댓글로 정보를 나누고, 그룹 채팅과 1:1 채팅으로 실시간 대화를 할 수 있습니다.</p>
+        <span class="role">담당: 백엔드</span>
+        <ul>
+          <li>회원가입·로그인, 소셜 로그인(Google, Kakao), JWT 인증</li>
+          <li>익명 게시판 · 댓글</li>
+          <li>STOMP 기반 실시간 그룹 / 1:1 채팅, 메시지 읽음 처리</li>
+          <li>팀원들과 API 명세를 함께 정하고, 기능별 브랜치와 PR로 협업</li>
+        </ul>
+        <div class="tech">
+          <span>Java 17</span><span>Spring Boot</span><span>Spring Security</span><span>JWT</span><span>WebSocket (STOMP)</span><span>MySQL</span><span>Docker</span><span>Vue.js</span>
+        </div>
+        <div class="links">
+          <a href="https://github.com/juwoojae/hufs-saram">GitHub 저장소 →</a>
+          <a href="https://hufs-saram.shop/">서비스 바로가기 →</a>
+        </div>
+      </article>
+    </section>
+
+    <section id="experience">
+      <h2>경험</h2>
+      <ul class="timeline">
+        <li>
+          <h3>🏆 바이브 코딩 대회 참가</h3>
+          <p>AI 도구와 함께 아이디어를 빠르게 코드로 구현해 보는 대회에 참가했습니다.</p>
+        </li>
+        <li>
+          <h3>📝 C언어 자격증 시험 응시</h3>
+          <p>C언어 기초를 탄탄히 하기 위해 자격증 시험에 도전했습니다.</p>
+        </li>
+        <li>
+          <h3>👥 오픈소스SW 팀 프로젝트</h3>
+          <p>HUFS-SARAM 프로젝트에서 백엔드를 맡아 팀원들과 서비스를 완성했습니다.</p>
+        </li>
+        <li>
+          <h3>📚 머신러닝 수업 수강</h3>
+          <p>AI 분야에 대한 관심을 본격적으로 키운 계기가 된 수업입니다.</p>
+        </li>
+      </ul>
     </section>
 
     <section id="skills">
@@ -121,6 +178,20 @@
         <li>HTML</li>
         <li>Java</li>
       </ul>
+    </section>
+
+    <section id="goals">
+      <h2>앞으로의 목표</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>🌱 다양한 경험 쌓기</h3>
+          <p>교내외 활동과 대회에 꾸준히 참여하며 다양한 경험을 쌓고 싶습니다.</p>
+        </div>
+        <div class="card">
+          <h3>🎓 학업에 충실하기</h3>
+          <p>전공 기초를 단단히 다지며 학점도 꼼꼼히 챙기겠습니다.</p>
+        </div>
+      </div>
     </section>
 
     <section id="contact">
